@@ -1,5 +1,5 @@
 {
-  "date": "2026-07-04",
+  "date": "2026-08-07",
   "count": 99,
   "provenance": "harvested from qwen3-coder:480b (Ollama cloud), human-curated, run-gated",
   "patterns": [
@@ -7,595 +7,796 @@
       "pattern": "raft_consensus",
       "category": "distributed",
       "source_session": 61,
-      "md5": "783de3dcd5dd0c34603a6f35bcdb4931"
+      "md5": "eaaca78f72676c2c0f2d7a853d2d1575",
+      "doc": "raft_consensus.md",
+      "doc_md5": "d762e58c6783756b179c827f8a560fb1"
     },
     {
       "pattern": "circuit_breaker",
       "category": "resilience",
       "source_session": 62,
-      "md5": "e3a85aab9a6f570811c29273c14dd41c"
+      "md5": "8b630d0c307555d2f263a9051cbd4e64",
+      "doc": "circuit_breaker.md",
+      "doc_md5": "28bc94166c72110754019c7d6c543127"
     },
     {
       "pattern": "object_pool_allocator",
       "category": "performance",
       "source_session": 64,
-      "md5": "a887a89ddc8c5deb988b897d2754c4f5"
+      "md5": "0266bbc28a493d42b3337083c7f787ed",
+      "doc": "object_pool_allocator.md",
+      "doc_md5": "8573d60bda152ee32f14a15288236b9c"
     },
     {
       "pattern": "rate_limiter",
       "category": "networking",
       "source_session": 65,
-      "md5": "d48a08ca3426cbde7cb68ad0625e5254"
+      "md5": "c9dc8c80f0a107724dcd052faffe5868",
+      "doc": "rate_limiter.md",
+      "doc_md5": "059af82f474ff879ebff2f861019a14a"
     },
     {
       "pattern": "trace_span_collector",
       "category": "monitoring",
       "source_session": 66,
-      "md5": "3c2883202123322b565711c7bfff1c87"
+      "md5": "eb4a9ad385cee7bcff13faabc279d33b",
+      "doc": "trace_span_collector.md",
+      "doc_md5": "fe3f58af1502b9ce855576dff514623b"
     },
     {
       "pattern": "priority_queue_scheduler",
       "category": "async",
       "source_session": 67,
-      "md5": "a316fbacaa26f7976ac4226056559db0"
+      "md5": "14a38e566f1924b3ad21e2d4af74715c",
+      "doc": "priority_queue_scheduler.md",
+      "doc_md5": "dfc821eeccdaa799f4d976761c94668d"
     },
     {
       "pattern": "segmented_wal",
       "category": "persistence",
       "source_session": 68,
-      "md5": "01af827877848d47fc5d831150d56634"
+      "md5": "1e33bfcf60672d20a906fa87b92d6556",
+      "doc": "segmented_wal.md",
+      "doc_md5": "cd424f33fc176955adde093d165c1ece"
     },
     {
       "pattern": "secure_envelope",
       "category": "security",
       "source_session": 69,
-      "md5": "15e8c4f31cba8206f4776273fbad6c31"
+      "md5": "b2f8266961758ccd742fb28a07e142f6",
+      "doc": "secure_envelope.md",
+      "doc_md5": "85b8e57b9f78ae75b0cf7796a7abc101"
     },
     {
       "pattern": "metric_aggregation_engine",
       "category": "monitoring",
       "source_session": 70,
-      "md5": "4ce106aa2a06a324a42d625397c70072"
+      "md5": "3f4a2129762457a7a8da02a1247677d7",
+      "doc": "metric_aggregation_engine.md",
+      "doc_md5": "b8d066c1400221936505e0e09ed0e64b"
     },
     {
       "pattern": "saga_coordinator",
       "category": "architecture",
       "source_session": 71,
-      "md5": "c14561dff51d906724aef808a4ae1674"
+      "md5": "6d09a9ec42f010f903d1b6484d407009",
+      "doc": "saga_coordinator.md",
+      "doc_md5": "02a9e76e0a7637646c08bbfa1a78564c"
     },
     {
       "pattern": "event_sourcing_store",
       "category": "architecture",
       "source_session": 72,
-      "md5": "8754dce9afdf8d1bf9cb5762e13eca93"
+      "md5": "32684584fd3444e983a1d60b22099ea2",
+      "doc": "event_sourcing_store.md",
+      "doc_md5": "522241172b0cc4893f30a8c8f24a3d26"
     },
     {
       "pattern": "connection_pool_health_checks",
       "category": "networking",
       "source_session": 73,
-      "md5": "adce306aca194c0716ad0ae09e2f2b39"
+      "md5": "f93b765b4e1739693891df4cf25712fa",
+      "doc": "connection_pool_health_checks.md",
+      "doc_md5": "f9f2a1dd2029403325634c3bd7233036"
     },
     {
       "pattern": "dead_letter_queue",
       "category": "resilience",
       "source_session": 74,
-      "md5": "2fb5a7f4e330660a7cc5cbb4db42b088"
+      "md5": "7cf1e2f31e2906063336d0c642d2ed52",
+      "doc": "dead_letter_queue.md",
+      "doc_md5": "d2055e36c1c53e0698ab669b7d5e7860"
     },
     {
       "pattern": "budget_allocator",
       "category": "performance",
       "source_session": 75,
-      "md5": "f7a35be44ecab8b6722aac9cd1d00bd6"
+      "md5": "dbfedd3134eee0bedb87d0254b4365b1",
+      "doc": "budget_allocator.md",
+      "doc_md5": "cfc8f8e8d104208d3e7c600a6635980a"
     },
     {
       "pattern": "trie",
       "category": "data_structures",
       "source_session": 77,
-      "md5": "a8b9bc0c0e4dcc5ccce36c65db57d4fc"
+      "md5": "dcb3ca39e11ef04b28e9814a5d5335a8",
+      "doc": "trie.md",
+      "doc_md5": "058d4bdf777b6400a736b91c4313068b"
     },
     {
       "pattern": "write_ahead_log",
       "category": "persistence",
       "source_session": 78,
-      "md5": "55b820d470b8be069a8f59e90fbe03b2"
+      "md5": "2975909f815ffa9930b02e5a9b2679a1",
+      "doc": "write_ahead_log.md",
+      "doc_md5": "9f3f370be18d7fdede5ad02664619fe5"
     },
     {
       "pattern": "lsm_tree",
       "category": "persistence",
       "source_session": 79,
-      "md5": "7387f39003d1917c5fce31036f339737"
+      "md5": "677c0b64c73669455dd5576dfd141a11",
+      "doc": "lsm_tree.md",
+      "doc_md5": "5aaacafcffcbf086d6678c3afeb69401"
     },
     {
       "pattern": "hotp_totp",
       "category": "security",
       "source_session": 80,
-      "md5": "c25fffaaf5704623d8bfe5a402010523"
+      "md5": "8b1b34d3b5cb2f14097b9708bf83b0f1",
+      "doc": "hotp_totp.md",
+      "doc_md5": "704d192913e569cfcaa0a300d60f9b4a"
     },
     {
       "pattern": "capability_access",
       "category": "security",
       "source_session": 81,
-      "md5": "0f29293f401db619ece799ba51ba7192"
+      "md5": "68ad393bc70a89cbf7a2a4779dff6d6e",
+      "doc": "capability_access.md",
+      "doc_md5": "52b001309f1fa408312a13dc74b74c26"
     },
     {
       "pattern": "consistent_hash_ring",
       "category": "distributed",
       "source_session": 82,
-      "md5": "a7f8a49c9be148b528480e6cb9023b3a"
+      "md5": "1a65f3e78c6d44ee45aa7c70b7662c05",
+      "doc": "consistent_hash_ring.md",
+      "doc_md5": "afb4a31e6fb5072de812584d696ae201"
     },
     {
       "pattern": "gossip_protocol",
       "category": "distributed",
       "source_session": 83,
-      "md5": "a4052a1c460a118fe3f81efea3adc77c"
+      "md5": "d04996779f7199523c60003ad75e4cf3",
+      "doc": "gossip_protocol.md",
+      "doc_md5": "ba22ca5e4ae1a40dbb4a6413784b7d32"
     },
     {
       "pattern": "async_task_queue",
       "category": "async",
       "source_session": 84,
-      "md5": "adbf01cf56d30e4b60c24ff44a15b1bc"
+      "md5": "6e8b8bcd621013ae49029eb91950a8a1",
+      "doc": "async_task_queue.md",
+      "doc_md5": "f8ee3db50fb9edcfb781c21f9d275253"
     },
     {
       "pattern": "image_stats",
       "category": "vision",
       "source_session": 89,
-      "md5": "8c204acfc4138ab4b7f53d3b8342df78"
+      "md5": "b9b60dbbde518ae4cd6d6a14d0357812",
+      "doc": "image_stats.md",
+      "doc_md5": "517d8565110af0ecf66710c5f736e366"
     },
     {
       "pattern": "fenwick_tree",
       "category": "data_structures",
       "source_session": 90,
-      "md5": "0da70477a7452dfee5a09d23c4f084e3"
+      "md5": "02cec9b03d49395fa97c2c88cf6f6bf8",
+      "doc": "fenwick_tree.md",
+      "doc_md5": "4354a73d06e2629bc63e978f07f7794b"
     },
     {
       "pattern": "window_sampler",
       "category": "monitoring",
       "source_session": 92,
-      "md5": "e5ef59855db83a40a25b9346d2c39f61"
+      "md5": "0449291af3207ee67e6b272ba14268d8",
+      "doc": "window_sampler.md",
+      "doc_md5": "cb27c49a84adf7b62440bf915919227e"
     },
     {
       "pattern": "event_logger",
       "category": "monitoring",
       "source_session": 93,
-      "md5": "cfd73f91a08d603b3dcba185d0988056"
+      "md5": "f0e26330958c831cf50b02c5afcb9c6c",
+      "doc": "event_logger.md",
+      "doc_md5": "822aa4976353e455707c26ed48f24232"
     },
     {
       "pattern": "http_retry_client",
       "category": "networking",
       "source_session": 95,
-      "md5": "ad5d230091fb37e0d5c7c241e931ea02"
+      "md5": "0f5494336f86d65eee90c1a269703ca9",
+      "doc": "http_retry_client.md",
+      "doc_md5": "b2184caf2da35ec2c74740e577ff53d5"
     },
     {
       "pattern": "chunked_reader",
       "category": "io",
       "source_session": 96,
-      "md5": "cc86e479ce56c1e91eee81292532a31a"
+      "md5": "62439a1dfc42ec169d9ef0a5e7a8d580",
+      "doc": "chunked_reader.md",
+      "doc_md5": "58cb52b19059b025220d0a8c6cab8301"
     },
     {
       "pattern": "csv_validator",
       "category": "io",
       "source_session": 97,
-      "md5": "6b6bec891be2de3d91981f32d1b9f0bd"
+      "md5": "89574d34c12fb8135a1b2bf07e12da49",
+      "doc": "csv_validator.md",
+      "doc_md5": "42c1bbf319b75fd8eb85cc70c09f0dd4"
     },
     {
       "pattern": "dependency_graph",
       "category": "reasoning",
       "source_session": 98,
-      "md5": "5f3a2a6a159de6a8bbd23c578db19470"
+      "md5": "823e712ba22df77264d71ca61985b46f",
+      "doc": "dependency_graph.md",
+      "doc_md5": "fe7fab43cfbed31019204bfd7928a1fd"
     },
     {
       "pattern": "rule_engine",
       "category": "reasoning",
       "source_session": 99,
-      "md5": "40619a3a2cb2b8f4a1fa72cd06e2ddac"
+      "md5": "7611bbe75c8c910a7da147b01055a10d",
+      "doc": "rule_engine.md",
+      "doc_md5": "cd8f1057283d2091c59062b6b05e04d2"
     },
     {
       "pattern": "lru_cache",
       "category": "performance",
       "source_session": 100,
-      "md5": "a26d514dd9a8e5afa80d741691be1887"
+      "md5": "a13a11c66ff34775b461a5fefe26e679",
+      "doc": "lru_cache.md",
+      "doc_md5": "edf44b254ab1b6fe031eccb80e20bc43"
     },
     {
       "pattern": "bulkhead_isolator",
       "category": "resilience",
       "source_session": 102,
-      "md5": "abc6f397a4aaacfc5cbffb5630ba38fd"
+      "md5": "f6f49a5203767e81235b9db37157b64b",
+      "doc": "bulkhead_isolator.md",
+      "doc_md5": "cdf0966179724d392a7c9a340be3f781"
     },
     {
       "pattern": "timeout_guard",
       "category": "resilience",
       "source_session": 103,
-      "md5": "45ce6644d31eb38f670e176e709520df"
+      "md5": "6796aa13f7aff78a7b00a625e5ff7042",
+      "doc": "timeout_guard.md",
+      "doc_md5": "6ea62abd92ed82efb2cb6fb941c16357"
     },
     {
       "pattern": "plugin_registry",
       "category": "architecture",
       "source_session": 104,
-      "md5": "59d361b368e2be9b62c01a7ef25165b9"
+      "md5": "a10be9fd63b6cd32dfab297bb63e13b4",
+      "doc": "plugin_registry.md",
+      "doc_md5": "111a969585382dd62c8e7d39a8cb3bcd"
     },
     {
       "pattern": "event_bus",
       "category": "architecture",
       "source_session": 105,
-      "md5": "e60fbfdd132fb3055d6048096d457f48"
+      "md5": "8e70fad4d2d2f2b55600fe67615345e6",
+      "doc": "event_bus.md",
+      "doc_md5": "df617fa1831189a492deb68f96b81f53"
     },
     {
       "pattern": "priority_task_scheduler",
       "category": "data_structures",
       "source_session": 106,
-      "md5": "cf40fa2d85fa567047b43a634e38dc4d"
+      "md5": "6fd222af21ee1fae5dfc681a51138618",
+      "doc": "priority_task_scheduler.md",
+      "doc_md5": "5ee8029ebc046b9f3bc27b539543147e"
     },
     {
       "pattern": "skip_list",
       "category": "data_structures",
       "source_session": 107,
-      "md5": "95fa3239c082128fed86cca5508875a4"
+      "md5": "c04e3a6d7ac8bafa90f8d30d73587659",
+      "doc": "skip_list.md",
+      "doc_md5": "17f5ab956ba976835f50aeeaf64ca86f"
     },
     {
       "pattern": "time_series_db",
       "category": "monitoring",
       "source_session": 108,
-      "md5": "8294b17fdc1b4970fdf40a56c832b26c"
+      "md5": "7fd32aabb9cf01f2407cb01fd238eff2",
+      "doc": "time_series_db.md",
+      "doc_md5": "e4cb6ea5e90f1379c932a752faffea9a"
     },
     {
       "pattern": "metric_aggregator",
       "category": "monitoring",
       "source_session": 109,
-      "md5": "ce7bfd405674472aec695901cf8d1edb"
+      "md5": "7229c397f6b8be8c6ba8fc6bd0a18ea4",
+      "doc": "metric_aggregator.md",
+      "doc_md5": "fa9d953bc0102b144f2fba9b4edc557b"
     },
     {
       "pattern": "pubsub_broker",
       "category": "async",
       "source_session": 110,
-      "md5": "fc22ebdda561f77a91420c240627d12c"
+      "md5": "ad33ea7d7f4c3a13ee8a4141cd54cb5f",
+      "doc": "pubsub_broker.md",
+      "doc_md5": "a4cdbac0eb35282680bce83064163d57"
     },
     {
       "pattern": "connection_pool",
       "category": "networking",
       "source_session": 111,
-      "md5": "ab8d82e053e3debd2ed6d26e065c7f19"
+      "md5": "5bbeb74ff36eca16b6ab36604b37f54d",
+      "doc": "connection_pool.md",
+      "doc_md5": "fadf2117f810ee677cfd7dedc3de0691"
     },
     {
       "pattern": "diff_engine",
       "category": "io",
       "source_session": 112,
-      "md5": "0b2e22b42169b625b311f96fbb219ea3"
+      "md5": "8b71b5a1da1ed4886ef97c9f42eff493",
+      "doc": "diff_engine.md",
+      "doc_md5": "380461faf78a9da9211e83ed591c3e32"
     },
     {
       "pattern": "resource_budget_allocator",
       "category": "performance",
       "source_session": 113,
-      "md5": "42659cf6aa12945436f6c343ae3a9996"
+      "md5": "32e82f4cce04c10de85e0d79dfc2a149",
+      "doc": "resource_budget_allocator.md",
+      "doc_md5": "90361320ac08042fdbf456f57fdf33f9"
     },
     {
       "pattern": "state_machine",
       "category": "architecture",
       "source_session": 114,
-      "md5": "39b6edb1c6b73b9cbc380f7919e27523"
+      "md5": "211ca16ecd5d2d1156d90570ea2e79e3",
+      "doc": "state_machine.md",
+      "doc_md5": "c28e45048dbc4b42a2ec406dd8f99904"
     },
     {
       "pattern": "expression_evaluator",
       "category": "reasoning",
       "source_session": 115,
-      "md5": "5debe9b9f04a0b02a467c749c4f0fbe5"
+      "md5": "75dc12f31674f316d66ec4edf1594ea4",
+      "doc": "expression_evaluator.md",
+      "doc_md5": "b7fb0651d043e08ef17479895fd7535b"
     },
     {
       "pattern": "avl_tree",
       "category": "data_structures",
       "source_session": 116,
-      "md5": "e82d057bc2a32190227a2304de1e07ac"
+      "md5": "31f1904ea587f810d07c7bee7ae2218b",
+      "doc": "avl_tree.md",
+      "doc_md5": "43e482745e0013eff89032469c03ba16"
     },
     {
       "pattern": "segment_tree",
       "category": "data_structures",
       "source_session": 117,
-      "md5": "ad965e75c57e13947e3304417480e33a"
+      "md5": "3eda4dfe65ff78bc50b350b5e01f5456",
+      "doc": "segment_tree.md",
+      "doc_md5": "a17d6a003d170a84124f07959b568453"
     },
     {
       "pattern": "log_pattern_matcher",
       "category": "monitoring",
       "source_session": 118,
-      "md5": "dc04c8e5f9da7a56d3f4f381afd29307"
+      "md5": "008d8507b3e11aa0ca469da38b5bf97e",
+      "doc": "log_pattern_matcher.md",
+      "doc_md5": "831235d944f1f5a1daf7e6fe1827f7bd"
     },
     {
       "pattern": "http_router",
       "category": "networking",
       "source_session": 121,
-      "md5": "cd65bd6b300e9e0a22b4e44c9235358b"
+      "md5": "865320a3ab3a3f1cf6a149113a93a113",
+      "doc": "http_router.md",
+      "doc_md5": "264e85f343acd1d67b178d8e591866cd"
     },
     {
       "pattern": "log_parser",
       "category": "io",
       "source_session": 122,
-      "md5": "7c50749c07e31d644c0d5d55e3bc3931"
+      "md5": "e358743287da514ae737720f2f5e7da4",
+      "doc": "log_parser.md",
+      "doc_md5": "b645506720dae3a9c66c7cdb077b02cd"
     },
     {
       "pattern": "job_scheduler",
       "category": "performance",
       "source_session": 123,
-      "md5": "e77637f3346c44c1ecee6a54ca6ce38c"
+      "md5": "205f7579f8fce2fefa454d9099d105be",
+      "doc": "job_scheduler.md",
+      "doc_md5": "52e6dead6145106c338e377ee9d9d724"
     },
     {
       "pattern": "message_encoder",
       "category": "architecture",
       "source_session": 124,
-      "md5": "ad2c1ddf28041a80419d15fb36b5b3af"
+      "md5": "ae95ecedff3f2795ff827df8e727d3cc",
+      "doc": "message_encoder.md",
+      "doc_md5": "57ee763f23ad3f4a301833039d6f21ca"
     },
     {
       "pattern": "csp_solver",
       "category": "reasoning",
       "source_session": 125,
-      "md5": "49cb07abbcc00862cc5e75f90c3f7387"
+      "md5": "905595501314f42dd3ceee36db7e5beb",
+      "doc": "csp_solver.md",
+      "doc_md5": "de00e27b94d24bff1e67a444c874ddc9"
     },
     {
       "pattern": "red_black_tree",
       "category": "data_structures",
       "source_session": 126,
-      "md5": "49fb0a932deadbe8859656961a87d633"
+      "md5": "7ee341910d055221e7fba5b128349d10",
+      "doc": "red_black_tree.md",
+      "doc_md5": "1bf616f35a616e19b6682ac437f9dbf2"
     },
     {
       "pattern": "union_find",
       "category": "data_structures",
       "source_session": 127,
-      "md5": "c960e5ce0066dce65514fe2eb3baab46"
+      "md5": "8a1853ecbfc85906cca31fbd63ffb24b",
+      "doc": "union_find.md",
+      "doc_md5": "4562f9ee1001d274e9982995e93f9307"
     },
     {
       "pattern": "alert_manager",
       "category": "monitoring",
       "source_session": 128,
-      "md5": "adbacf1af39442fab80ed39948da0ca0"
+      "md5": "b8fa2d06aa592d5b3791f0c42ca42c3d",
+      "doc": "alert_manager.md",
+      "doc_md5": "122c906b56c4f7f4ccf906a7bf75b526"
     },
     {
       "pattern": "distributed_lock_manager",
       "category": "distributed",
       "source_session": 129,
-      "md5": "8948288e82cb0204d603bbd19d7b100f"
+      "md5": "ed864a2afc528a58c96ef0a315b72962",
+      "doc": "distributed_lock_manager.md",
+      "doc_md5": "070e082c1a680e91f9a2a648c19cdf4c"
     },
     {
       "pattern": "ini_parser",
       "category": "io",
       "source_session": 132,
-      "md5": "e0998e8beacd7a05c2d4b1ac31256df7"
+      "md5": "b8b740172b4c93ab9d798b6be09c17be",
+      "doc": "ini_parser.md",
+      "doc_md5": "99bc16423744d33e70c7d602bbc2ae7e"
     },
     {
       "pattern": "token_bucket",
       "category": "performance",
       "source_session": 133,
-      "md5": "3f3f9f922d61a4f7983c7a40ee0063dc"
+      "md5": "2800a872ee746826804bcc5c9fec5ff2",
+      "doc": "token_bucket.md",
+      "doc_md5": "cde528fd230880e5a2bc83fb56351819"
     },
     {
       "pattern": "sat_solver",
       "category": "reasoning",
       "source_session": 135,
-      "md5": "08afa3b77bfa6da614ea107ffaeda84b"
+      "md5": "c73e9cb38ead907db159034509432fe3",
+      "doc": "sat_solver.md",
+      "doc_md5": "d1c36ab6b9bdf40d4c672f3458bcc34e"
     },
     {
       "pattern": "treap",
       "category": "data_structures",
       "source_session": 137,
-      "md5": "f470169f0eb92ced755732eabec77910"
+      "md5": "f2a1bae18d4dcdda5fc2e73d3ee99902",
+      "doc": "treap.md",
+      "doc_md5": "8aea2d119e0f72c38df0f67e9b86a777"
     },
     {
       "pattern": "metrics_formatter",
       "category": "monitoring",
       "source_session": 138,
-      "md5": "b5bec0faed0af5e2162970bc6bd4d9b8"
+      "md5": "b806f59209bbf468eb9b13fba63b18e9",
+      "doc": "metrics_formatter.md",
+      "doc_md5": "2770858bdfb83ce26d5e428f850b67e9"
     },
     {
       "pattern": "g_counter_crdt",
       "category": "distributed",
       "source_session": 139,
-      "md5": "d03cdc03bce69a18116d44cdde3f00ee"
+      "md5": "078b75625d954cfb44d7eddf64d9127d",
+      "doc": "g_counter_crdt.md",
+      "doc_md5": "3aef1f1f7662c4eed8523ce3884da191"
     },
     {
       "pattern": "url_router",
       "category": "networking",
       "source_session": 141,
-      "md5": "6023ad50cbda629ca5312021e7b8bd61"
+      "md5": "e4233de40dec2cbcad8d8ffe7b8e980c",
+      "doc": "url_router.md",
+      "doc_md5": "24398eef64ba4dc98d31f66162895582"
     },
     {
       "pattern": "work_stealing_queue",
       "category": "performance",
       "source_session": 143,
-      "md5": "806608a7e91d22ca96eb7a7c018105b5"
+      "md5": "d75bd23eeed5d3357d1860af98bdaa8d",
+      "doc": "work_stealing_queue.md",
+      "doc_md5": "367aa59374188caf85c837c6dafa9741"
     },
     {
       "pattern": "minimax_game_search",
       "category": "reasoning",
       "source_session": 145,
-      "md5": "b8a38c21ea221dbea59e87efa04e5972"
+      "md5": "b4d09a73d6b7828f4e46e14b52a0b34a",
+      "doc": "minimax_game_search.md",
+      "doc_md5": "e2869463090f47c513c98fc6ed32bf4f"
     },
     {
       "pattern": "ordered_map",
       "category": "data_structures",
       "source_session": 146,
-      "md5": "9d8f38b5b7d5d070a88bba9a431da0e3"
+      "md5": "6c26d2f345fdaada6ab695775c4504e8",
+      "doc": "ordered_map.md",
+      "doc_md5": "09fc3a6fdc0869f1cb943fc7e0cd9dd2"
     },
     {
       "pattern": "kd_tree",
       "category": "data_structures",
       "source_session": 147,
-      "md5": "d5ab4bbaca93fbf98bcfaa92e25fbb0b"
+      "md5": "61d28d39c5eac759ef0290f0694da52f",
+      "doc": "kd_tree.md",
+      "doc_md5": "541ced19ef88047ea2394beaae2be92f"
     },
     {
       "pattern": "trace_collector",
       "category": "monitoring",
       "source_session": 148,
-      "md5": "8a8cd2aa0ca3e857749536f4132aed41"
+      "md5": "1a97078ac382a9cc93668d81e2df9ef0",
+      "doc": "trace_collector.md",
+      "doc_md5": "f25a80d83a64ebe12987c4fa5e7fbb25"
     },
     {
       "pattern": "vector_clock",
       "category": "distributed",
       "source_session": 149,
-      "md5": "a30bc1e12cdfabc9d074153bc9cff977"
+      "md5": "c1c76c1ed701e469aee1b0219bf20f11",
+      "doc": "vector_clock.md",
+      "doc_md5": "ccf8e85aeb58629bc24d3f3110154d8d"
     },
     {
       "pattern": "template_engine",
       "category": "io",
       "source_session": 152,
-      "md5": "1b64a7ad9d86f2240cbef58dd475d21a"
+      "md5": "9e6dafddedabbda6187e24bbf7482bdf",
+      "doc": "template_engine.md",
+      "doc_md5": "b5c36d1ebb05f1527a39cb88d28bdd9d"
     },
     {
       "pattern": "free_list_allocator",
       "category": "performance",
       "source_session": 153,
-      "md5": "59077ca0b235900c12673f4d99691f68"
+      "md5": "15cc84ee9ff9b1c54a474cd68c439c7d",
+      "doc": "free_list_allocator.md",
+      "doc_md5": "c43627b57e143c3678175fc7739550c7"
     },
     {
       "pattern": "astar_pathfinding",
       "category": "reasoning",
       "source_session": 155,
-      "md5": "09be31b98ce6258fc930ead74f717420"
+      "md5": "60863685399232788d7d042fd760aa46",
+      "doc": "astar_pathfinding.md",
+      "doc_md5": "fb1160e7cf4565f698043e2250be05c8"
     },
     {
       "pattern": "persistent_deque",
       "category": "data_structures",
       "source_session": 156,
-      "md5": "97c2732427214ee2f3478fc0277a402d"
+      "md5": "fded1dd53ad73c7e050196f27585a843",
+      "doc": "persistent_deque.md",
+      "doc_md5": "57afad1aaa384e03862c10e69384aefa"
     },
     {
       "pattern": "interval_tree",
       "category": "data_structures",
       "source_session": 157,
-      "md5": "4645293c4d06233fa6cb682b9edb146c"
+      "md5": "3f39801939849100f12adf2790fc4a7f",
+      "doc": "interval_tree.md",
+      "doc_md5": "8c15399d9c64b386463109c4bdc97321"
     },
     {
       "pattern": "trace_sampler",
       "category": "monitoring",
       "source_session": 158,
-      "md5": "7f34694fd0ea3ce84e4a9a1a13006cea"
+      "md5": "a4cdc472d3bc61bb82b4ca2f0e89eff0",
+      "doc": "trace_sampler.md",
+      "doc_md5": "67482c5ce8947bd415493ec756631b20"
     },
     {
       "pattern": "crdt_sets",
       "category": "distributed",
       "source_session": 159,
-      "md5": "2c02a15931005277db549220914b1a50"
+      "md5": "e966a1988b0434b80920f9d5a4fde040",
+      "doc": "crdt_sets.md",
+      "doc_md5": "fb30d290725256b2946aebf92cb88e7d"
     },
     {
       "pattern": "cancellable_task_group",
       "category": "async",
       "source_session": 160,
-      "md5": "34d88b160521f83349e9615d1f26e4af"
+      "md5": "43c1af8c0434a028a68051e2a04f1512",
+      "doc": "cancellable_task_group.md",
+      "doc_md5": "3060e2d6058d85f1babddbbe9ee8d08b"
     },
     {
       "pattern": "dns_cache",
       "category": "networking",
       "source_session": 161,
-      "md5": "26a138a4c37e3659591127f59ba907ff"
+      "md5": "02bd4aeca3c62a5e5ef2eb4346c809dd",
+      "doc": "dns_cache.md",
+      "doc_md5": "8862eff0ce9c62dc2ffff1acddbc7214"
     },
     {
       "pattern": "batch_controller",
       "category": "performance",
       "source_session": 163,
-      "md5": "77186ebd7ea8980e4245a30d4fd6115a"
+      "md5": "f2d211e65164a915148302cda00dad22",
+      "doc": "batch_controller.md",
+      "doc_md5": "3144fd124129411a5296dfee93dd8fc9"
     },
     {
       "pattern": "decision_tree",
       "category": "reasoning",
       "source_session": 165,
-      "md5": "c1f6e3535e8238efecf000e2adbfe8d3"
+      "md5": "5cb213d7fb1c8cb198da8b03087e5944",
+      "doc": "decision_tree.md",
+      "doc_md5": "5bfae3446482b4743b717c5d96aeac71"
     },
     {
       "pattern": "suffix_array",
       "category": "data_structures",
       "source_session": 166,
-      "md5": "d549d7b4cb48b587c50ab8a077d906df"
+      "md5": "871212e8d88f19c6c1a5845a0ffd058b",
+      "doc": "suffix_array.md",
+      "doc_md5": "35f538bdd27483d2bbf7cd650f9742a5"
     },
     {
       "pattern": "radix_tree",
       "category": "data_structures",
       "source_session": 167,
-      "md5": "69616ab366c002e2eca2586a5aa1273f"
+      "md5": "d9c5da8117b4a186ce6daac83f6c0f04",
+      "doc": "radix_tree.md",
+      "doc_md5": "1593bddac01ed34c573e2e6dc191898d"
     },
     {
       "pattern": "timer_stack",
       "category": "monitoring",
       "source_session": 168,
-      "md5": "72919b3b323b8a2487bbd10cab0c1856"
+      "md5": "11d9d2c873155864b3141451a8c2f16a",
+      "doc": "timer_stack.md",
+      "doc_md5": "a0058d7980d488eedac4b20bfc26ded4"
     },
     {
       "pattern": "quorum_consensus",
       "category": "distributed",
       "source_session": 169,
-      "md5": "3d21ce3ba9237ccac04318ae2e4f5e65"
+      "md5": "e0e496784e5d04138f6c5f55aa53d98d",
+      "doc": "quorum_consensus.md",
+      "doc_md5": "3bdf344215b673a793effb2cc6fce20f"
     },
     {
       "pattern": "reactive_signals",
       "category": "async",
       "source_session": 170,
-      "md5": "b0f1f4a78109ec166bc68166f87e79f7"
+      "md5": "7c1378fb01841b5a848681660ff1171c",
+      "doc": "reactive_signals.md",
+      "doc_md5": "a68b826f9b88834c380b2408888c91ab"
     },
     {
       "pattern": "packet_parser",
       "category": "networking",
       "source_session": 171,
-      "md5": "4abd3b55c3e5ecd25eb6b421f482fcaf"
+      "md5": "5e26940f2197b4a1e5dde8af39d39bfa",
+      "doc": "packet_parser.md",
+      "doc_md5": "f7d9f1f1c6fb133812935e37569f90f3"
     },
     {
       "pattern": "csv_to_json",
       "category": "io",
       "source_session": 172,
-      "md5": "9f8653d81ef3b3819f52d1976776b0a4"
+      "md5": "39dad2caab5d01593a3731162f5477a0",
+      "doc": "csv_to_json.md",
+      "doc_md5": "6a699d6481c732177a18d4640da7432e"
     },
     {
       "pattern": "rw_lock",
       "category": "performance",
       "source_session": 173,
-      "md5": "e3e92110f3c9459bdbc7c812fa3a9030"
+      "md5": "4b5035568eee86a81f9025aec4ce8c03",
+      "doc": "rw_lock.md",
+      "doc_md5": "e7b7ff3a6745cb63b8a9c659ee61e547"
     },
     {
       "pattern": "cqrs_bus",
       "category": "architecture",
       "source_session": 174,
-      "md5": "dff0558b1cbcea5d98c8639398ceb406"
+      "md5": "d308cc41fb51a033683c4c64486950f7",
+      "doc": "cqrs_bus.md",
+      "doc_md5": "4aac7ebe4c020b1f34355cc9856b88f8"
     },
     {
       "pattern": "bayesian_network",
       "category": "reasoning",
       "source_session": 175,
-      "md5": "73bb8b0acd4e695365b6dd0130e86e58"
+      "md5": "b1896ec200758ee8d989bc9888f62931",
+      "doc": "bayesian_network.md",
+      "doc_md5": "28b029cf10e7d6ea2c36b6015cf7c66c"
     },
     {
       "pattern": "merkle_tree",
       "category": "data_structures",
       "source_session": 176,
-      "md5": "ba4e639be5045df9d2792e82698e5aec"
+      "md5": "6bce55e0795a9402c263b04d41ec38fc",
+      "doc": "merkle_tree.md",
+      "doc_md5": "e36f0850dcbb97bb6b162dc7d6ee0064"
     },
     {
       "pattern": "binary_indexed_tree",
       "category": "data_structures",
       "source_session": 177,
-      "md5": "bc27550e81682f797ad0351607add890"
+      "md5": "b5af1a75ca2a9c110c45d1bc7242c877",
+      "doc": "binary_indexed_tree.md",
+      "doc_md5": "6fca2eb9c0edc9970b10b54bb0e9d818"
     },
     {
       "pattern": "service_registry",
       "category": "distributed",
       "source_session": 178,
-      "md5": "d04f5095180e55961c439ed1762c90b4"
+      "md5": "ae3d0a1bb0034cf9b2aad67e7ab4f4a4",
+      "doc": "service_registry.md",
+      "doc_md5": "59f3dcc55cdd818265d78f3db16df7a2"
     },
     {
       "pattern": "rtt_estimator",
       "category": "networking",
       "source_session": 180,
-      "md5": "bab1789beb979b48f526e5152c64b0f4"
+      "md5": "faa2c25d05a6ff2a2525652f1a178ad5",
+      "doc": "rtt_estimator.md",
+      "doc_md5": "597402f28509f7f53c63aa42977eebec"
     },
     {
       "pattern": "arg_parser",
       "category": "io",
       "source_session": 181,
-      "md5": "37f2cffa2ab38a6a39cbe6eaf7141220"
+      "md5": "0b3e841fa2d6f878b7eebf448e9b9c51",
+      "doc": "arg_parser.md",
+      "doc_md5": "632ca00d3062bad140243d9d2c9b6817"
     },
     {
       "pattern": "hyperloglog",
       "category": "performance",
       "source_session": 182,
-      "md5": "5958feb50e6676e3a563bafc258a816b"
+      "md5": "a7041520ae089ab04ab30646ba2477a9",
+      "doc": "hyperloglog.md",
+      "doc_md5": "cac6322d9efa3f55706b7df8c108e65d"
     },
     {
       "pattern": "bloom_filter",
       "category": "data_structures",
       "source_session": 183,
-      "md5": "9f727983fcc1d79441ef587210ae8715"
+      "md5": "974ee7652142642546976bd26ff956f4",
+      "doc": "bloom_filter.md",
+      "doc_md5": "dd462b8f097684c9ea9d0cd74cddf7fd"
     }
-  ]
+  ],
+  "docs": 99,
+  "source": "synced from the signed AURA Pattern Library; each pattern and its doc are byte-identical to the canonical copy",
+  "gate": "tools/run_gate.py — every pattern executed; 99/99 PASS on 2026-08-07"
 }
